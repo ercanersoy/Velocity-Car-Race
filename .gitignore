@@ -1,0 +1,15 @@
+# Build products
+src/*.o
+velocity-car-race-linux64
+velocity-car-race-linux32
+velocity-car-race-win64.exe
+velocity-car-race-win32.exe
+
+# Runtime settings (created next to the executable)
+velocity-car-race.cfg
+
+# Editor and OS leftovers
+*~
+*.swp
+.DS_Store
+Thumbs.db
